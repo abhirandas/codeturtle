@@ -1,4 +1,3 @@
-import { ModeToggle } from "@/components/ui/toggle-mode";
 import Image from "next/image";
 
 export default function Home() {
